@@ -1,5 +1,3 @@
-# FAQ
-
 #### "Does everything work?"
 Not everything, some features will inherently never work under macOS. The most needed, day-to-day features, however, work as they do in a real Mac. See [Summary](https://tylernguyen.github.io/x1c6-hackintosh/Summary/).
 
